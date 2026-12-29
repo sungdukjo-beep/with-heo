@@ -199,6 +199,9 @@ section.alt{background:var(--cream)}
 .more summary:hover em{background:var(--cocoa);color:#fff}
 .more[open] summary{border-bottom:1px solid var(--line)}
 .more .cred,.more .fee-in{padding:22px 24px 24px}
+.prog{counter-reset:pg}
+.prog .pc .bd{padding:22px 22px 24px}
+.prog .pc .bd:before{counter-increment:pg;content:counter(pg,decimal-leading-zero);display:block;font-family:var(--serif);font-size:24px;font-weight:700;line-height:1;color:var(--gold2);margin-bottom:10px}
 .more .orgs-in{margin-top:0;padding:22px 24px 24px}
 .more .orgs-in .box{background:var(--bg)}
 .key-orgs{margin-top:18px;background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px 24px}
@@ -356,12 +359,12 @@ footer .links a:first-child{margin-left:0}
   <div class="in">
     <div class="sh"><span class="kick">LECTURE PROGRAMS</span><h2>강의 프로그램</h2><p>대상과 시간, 기관의 상황에 맞춰 주제와 구성을 조정합니다.</p></div>
     <div class="prog">
-      <div class="pc"><img src="images/p-mbti.jpg" alt=""><div class="bd"><div class="tg">기업 · 대학</div><h3>TCI · MBTI 워크숍</h3><p>기질과 성격을 이해하고 팀 안에서 소통하는 법</p></div></div>
-      <div class="pc"><img src="images/p-stress.jpg" alt=""><div class="bd"><div class="tg">직장인 · 상담자</div><h3>스트레스 관리 · 번아웃 예방 · 자기돌봄</h3><p>감정관리, 자기자비로 소진을 예방하기</p></div></div>
-      <div class="pc"><img src="images/p-love.jpg" alt=""><div class="bd"><div class="tg">대학생 · 청년 · 부부</div><h3>애착으로 이해하는 연애 · 부부관계</h3><p>관계와 갈등이 반복되는 이유</p></div></div>
-      <div class="pc"><img src="images/p-group.jpg" alt=""><div class="bd"><div class="tg">조직</div><h3>의사소통 · 팀워크 향상</h3><p>직원 대상 소통 프로그램</p></div></div>
-      <div class="pc"><img src="images/p-counsel.jpg" alt=""><div class="bd"><div class="tg">대학생</div><h3>대학생 대상 강의</h3><p>대학생활 적응, 시험불안, 연애관계, 자기이해</p></div></div>
-      <div class="pc"><img src="images/p-self.jpg" alt=""><div class="bd"><div class="tg">누구나 · 부모</div><h3>자기이해 · 부모-자녀관계</h3><p>감정을 통해 나를 이해하고, 아이의 마음을 담아주기</p></div></div>
+      <div class="pc"><div class="bd"><div class="tg">기업 · 대학</div><h3>TCI · MBTI 워크숍</h3><p>기질과 성격을 이해하고 팀 안에서 소통하는 법</p></div></div>
+      <div class="pc"><div class="bd"><div class="tg">직장인 · 상담자</div><h3>스트레스 관리 · 번아웃 예방 · 자기돌봄</h3><p>감정관리, 자기자비로 소진을 예방하기</p></div></div>
+      <div class="pc"><div class="bd"><div class="tg">대학생 · 청년 · 부부</div><h3>애착으로 이해하는 연애 · 부부관계</h3><p>관계와 갈등이 반복되는 이유</p></div></div>
+      <div class="pc"><div class="bd"><div class="tg">조직</div><h3>의사소통 · 팀워크 향상</h3><p>직원 대상 소통 프로그램</p></div></div>
+      <div class="pc"><div class="bd"><div class="tg">대학생</div><h3>대학생 대상 강의</h3><p>대학생활 적응, 시험불안, 연애관계, 자기이해</p></div></div>
+      <div class="pc"><div class="bd"><div class="tg">누구나 · 부모</div><h3>자기이해 · 부모-자녀관계</h3><p>감정을 통해 나를 이해하고, 아이의 마음을 담아주기</p></div></div>
     </div>
 
     <p class="note" style="margin-top:18px">위 주제 외에도 기관의 상황과 대상에 맞춰 함께 구성합니다.</p>
@@ -373,7 +376,7 @@ footer .links a:first-child{margin-left:0}
       <div><small>강의 활동</small><b>2010~</b></div>
     </div>
 
-    <div class="key-orgs"><small>함께한 주요 기관</small><div class="chips"><span>공무원연금공단</span><span>한국산림복지진흥원</span><span>스타벅스</span><span>현대자동차</span><span>LG디스플레이</span><span>한국장학재단</span><span>국민대학교</span><span>한신대학교</span><span>카이스트 상담센터</span><span>강남구청</span></div></div>
+    <div class="key-orgs"><small>함께한 주요 기관</small><div class="chips"><span>공무원연금공단</span><span>한국산림복지진흥원</span><span>경기농협</span><span>스타벅스</span><span>현대자동차</span><span>LG디스플레이</span><span>한국장학재단</span><span>국민대학교</span><span>한신대학교</span><span>한남대학교</span><span>을지대학교</span><span>숙명여자대학교</span><span>카이스트 상담센터</span><span>건양대학교</span><span>한국교통대학교</span><span>한밭대학교</span><span>강남구청</span></div></div>
 
     <details class="more" id="orgs-more">
       <summary><span><b>전체 강의 이력 보기</b><small>기업 · 공공기관, 대학 특강 · 수업, 집단상담의 연도와 강의 주제</small></span><em></em></summary>
