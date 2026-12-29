@@ -344,6 +344,11 @@ section.sep:before{content:"";position:absolute;top:0;left:50%;transform:transla
 .photo .tag{left:28px;right:28px;bottom:26px;background:none;border:0;border-radius:0;padding:0;box-shadow:none;color:rgba(255,255,255,.88);font-size:14px;letter-spacing:.02em;z-index:1}
 .photo .tag b{color:#fff;font-size:19px;margin-bottom:4px;letter-spacing:0}
 @media(max-width:960px){.photo .tag{left:22px;bottom:20px}}
+
+/* 사진 캡션: 깔끔한 고딕 + 가독성 */
+.photo:after{height:48%;background:linear-gradient(to top,rgba(40,30,24,.72) 0%,rgba(40,30,24,.35) 45%,rgba(40,30,24,0) 100%)}
+.photo .tag{font-family:var(--sans);color:#fff;font-size:15px;font-weight:500;letter-spacing:-.01em;text-shadow:0 1px 6px rgba(0,0,0,.35)}
+.photo .tag b{font-family:var(--sans);font-weight:700;font-size:20px;letter-spacing:-.02em;margin-bottom:6px}
 </style>
 </head>
 <body>
@@ -382,7 +387,7 @@ section.sep:before{content:"";position:absolute;top:0;left:50%;transform:transla
     </div>
     <div class="photo">
       <img src="images/hero.jpg?v=2" alt="허보연 상담심리전문가">
-      <div class="tag"><b>따뜻하고 섬세한 상담자</b>깊이 이해하고 공감합니다</div>
+      <div class="tag"><b>따뜻하고 섬세한 상담사</b>깊이 이해하고 공감합니다</div>
     </div>
   </div>
 </div>
