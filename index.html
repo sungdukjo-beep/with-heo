@@ -332,6 +332,11 @@ section.band{background:var(--sage-t)}
 .more-link{margin:22px 0 0;text-align:right}
 .more-link a{text-decoration:none;font-weight:700;font-size:14.5px;color:var(--brown)}
 .more-link a:hover{color:var(--cocoa);text-decoration:underline;text-underline-offset:3px}
+
+/* 편지 섹션 위 구분선 */
+section.sep{position:relative}
+section.sep:before{content:"";position:absolute;top:0;left:50%;transform:translateX(-50%);width:calc(min(1120px,100%) - 48px);height:1px;background:#D9CBB9}
+@media(max-width:600px){section.sep:before{width:calc(100% - 36px)}}
 </style>
 </head>
 <body>
@@ -625,13 +630,13 @@ section.band{background:var(--sage-t)}
 </section>
 
 <!-- 상담을 고민하는 분께 -->
-<section>
+<section class="sep">
   <div class="in letter">
     <span class="kick">TO YOU</span>
     <h2>상담을 망설이고 계신가요?</h2>
     <p>‘지금까지 잘 살아왔는데 꼭 상담을 받아야 할까? 모르는 사람에게 내 이야기를 잘 할 수 있을까?’ 이런 고민은 자연스러운 일입니다. 나를 보고 내 어려움을 마주하는 데에는 큰 용기가 필요하니까요.</p>
     <p class="voice">“상담에 오기 잘한 것 같아요. 더 빨리 올 걸 그랬어요.”</p>
-    <p>상담을 통해 ‘있는 그대로의 나’를 받아들이고, 스스로 문제를 풀어갈 힘을 찾으시길 바랍니다. 당신의 삶이 더 편안하고 풍성해지는 과정을 함께하고 싶습니다.</p>
+    <p>상담을 통해 자신에 대해 깊이 있게 이해하고, ‘있는 그대로의 나’를 받아들일 수 있으면 좋겠습니다.<br>자기 자신에 대해 바르게 이해할 때, 스스로에게 더욱 편안함과 자신감을 갖게 되고, 타인을 이해할 수 있게 되며, 스스로 문제해결을 할 수 있는 힘이 생기게 됩니다.<br>당신의 삶이 더욱 편안하고 풍성해질 수 있도록 그 과정을 함께하고 싶습니다.</p>
   </div>
 </section>
 
