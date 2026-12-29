@@ -199,6 +199,11 @@ section.alt{background:var(--cream)}
 .more summary:hover em{background:var(--cocoa);color:#fff}
 .more[open] summary{border-bottom:1px solid var(--line)}
 .more .cred,.more .fee-in{padding:22px 24px 24px}
+.more .orgs-in{margin-top:0;padding:22px 24px 24px}
+.more .orgs-in .box{background:var(--bg)}
+.key-orgs{margin-top:18px;background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px 24px}
+.key-orgs small{display:block;font-size:13px;font-weight:700;color:var(--gold);margin-bottom:10px}
+#orgs-more{margin-top:14px}
 .more.fees{grid-column:1/-1;margin-top:0}
 .more .fee-in .box{background:var(--bg)}
 .more .fee-in .chips span{background:#fff}
@@ -368,7 +373,11 @@ footer .links a:first-child{margin-left:0}
       <div><small>강의 활동</small><b>2010~</b></div>
     </div>
 
-    <div class="orgs">
+    <div class="key-orgs"><small>함께한 주요 기관</small><div class="chips"><span>공무원연금공단</span><span>한국산림복지진흥원</span><span>스타벅스</span><span>현대자동차</span><span>LG디스플레이</span><span>한국장학재단</span><span>국민대학교</span><span>한신대학교</span><span>카이스트 상담센터</span><span>강남구청</span></div></div>
+
+    <details class="more" id="orgs-more">
+      <summary><span><b>전체 강의 이력 보기</b><small>기업 · 공공기관, 대학 특강 · 수업, 집단상담의 연도와 강의 주제</small></span><em></em></summary>
+      <div class="orgs orgs-in">
       <div class="box"><h3>기업 · 공공기관</h3><ul>
         <li>공무원연금공단<i>2026 · 총 6회</i><small>TCI를 활용한 자기이해와 스트레스 관리</small></li>
         <li>한국산림복지진흥원<i>2026 · 2024</i><small>워킹맘·워킹대디 TCI 특강, TCI 결혼 특강</small></li>
@@ -401,6 +410,7 @@ footer .links a:first-child{margin-left:0}
         <li>고려대학교 세종<i>2020</i><small>대학생활 적응·대인관계 온라인 집단상담</small></li>
       </ul></div>
     </div>
+    </details>
 
     <div class="steps">
       <div class="step"><b>문의서 작성</b><span>기관, 대상과 인원, 희망 일정, 원하는 주제를 적어 주세요</span></div>
@@ -570,9 +580,9 @@ footer .links a:first-child{margin-left:0}
 document.querySelectorAll('nav a').forEach(a=>a.addEventListener('click',()=>document.querySelector('nav').classList.remove('open')));
 </script>
 <script>
-(function(){function o(){if(location.hash==='#career'){var d=document.getElementById('career');if(d){d.open=true;d.scrollIntoView();}}}
+(function(){function o(){var g=document.getElementById('group');if(location.hash==='#group'&&g){var p=g.closest('details');if(p)p.open=true;g.scrollIntoView();}if(location.hash==='#career'){var d=document.getElementById('career');if(d){d.open=true;d.scrollIntoView();}}}
 document.querySelectorAll('a[href="#career"]').forEach(function(a){a.addEventListener('click',function(){var d=document.getElementById('career');if(d)d.open=true;});});
-window.addEventListener('hashchange',o);o();})();
+document.querySelectorAll('a[href="#group"]').forEach(function(a){a.addEventListener('click',function(){var p=document.getElementById('orgs-more');if(p)p.open=true;});});window.addEventListener('hashchange',o);o();})();
 </script>
 </body>
 </html>
