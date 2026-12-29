@@ -251,7 +251,8 @@ footer .links a:first-child{margin-left:0}
 /* clean refresh: 한 톤 + 얇은 선 + 글자 위계 */
 :root{--rule:#DCD1C3;--rule2:#E9E1D6}
 section.thin{padding-top:0}
-section.thin .in{border-top:1px solid var(--rule);padding-top:72px}
+section.thin .in{padding-top:72px;background:linear-gradient(var(--rule),var(--rule)) no-repeat 24px 0/calc(100% - 48px) 1px}
+@media(max-width:600px){section.thin .in{background-position:18px 0;background-size:calc(100% - 36px) 1px}}
 /* 공통: 칠한 상자 대신 얇은 선 */
 .box,.cgrid .box{background:transparent;border:1px solid var(--rule);border-radius:6px;box-shadow:none}
 /* 소개 특징 */
