@@ -248,80 +248,89 @@ footer .links a:first-child{margin-left:0}
   .cc a.ghost{margin:8px 0 0}
 }
 
-/* design refresh: 상자 단조로움 줄이기 */
-:root{--sage:#5F7C62;--sage-t:#E3EADF;--terra:#B0653D;--terra-t:#F4DECF;--rose:#A85F5A;--rose-t:#F3E1DC;--honey:#9C7424;--honey-t:#F2E2BF;--mist:#4F6B78;--mist-t:#DCE5E9;--clay:#8A5A3C;--clay-t:#EAD6C4}
-/* 소개 특징: 상자 대신 선과 점 */
-.traits{gap:4px 32px}
-.trait{background:transparent;border:0;border-radius:0;border-top:1px solid var(--sand);padding:18px 0 10px}
-.trait h3{display:flex;align-items:center;gap:10px}
-.trait h3:before{content:"";width:8px;height:8px;border-radius:50%;background:var(--terra);flex:none}
-.quote{background:var(--cream);border-left-color:var(--terra)}
-/* 펼치기: 점선 테두리, 펼치면 흰 바탕 */
-.more{background:transparent;border:1.5px dashed rgba(138,107,87,.45)}
-.more[open]{background:#fff;border-style:solid;border-color:var(--line)}
-.more summary em{background:var(--cocoa);color:#fff;border-color:var(--cocoa)}
-.more summary:hover em{background:var(--terra);border-color:var(--terra)}
-/* 강의 프로그램: 색 타일 */
-.prog .pc{border:0;border-radius:20px;transition:transform .15s}
-.prog .pc:hover{transform:translateY(-2px)}
-.prog .pc:nth-child(1){background:var(--terra-t);--c:var(--terra)}
-.prog .pc:nth-child(2){background:var(--sage-t);--c:var(--sage)}
-.prog .pc:nth-child(3){background:var(--rose-t);--c:var(--rose)}
-.prog .pc:nth-child(4){background:var(--mist-t);--c:var(--mist)}
-.prog .pc:nth-child(5){background:var(--honey-t);--c:var(--honey)}
-.prog .pc:nth-child(6){background:var(--clay-t);--c:var(--clay)}
-.prog .pc .bd:before,.prog .pc .tg{color:var(--c)}
-.prog .pc .bd:before{opacity:.75}
-.prog .pc p{color:#5d5149}
-/* 실적 숫자: 짙은 띠 */
-.stats{gap:0;background:var(--cocoa);border-radius:20px;overflow:hidden;margin-top:36px}
-.stats div{background:transparent;border:0;border-right:1px solid rgba(255,255,255,.14);border-radius:0;padding:26px 16px}
+/* clean refresh: 한 톤 + 얇은 선 + 글자 위계 */
+:root{--rule:#DCD1C3;--rule2:#E9E1D6}
+section.thin{padding-top:0}
+section.thin .in{border-top:1px solid var(--rule);padding-top:72px}
+/* 공통: 칠한 상자 대신 얇은 선 */
+.box,.cgrid .box{background:transparent;border:1px solid var(--rule);border-radius:6px;box-shadow:none}
+/* 소개 특징 */
+.traits{gap:0 36px}
+.trait{background:transparent;border:0;border-radius:0;border-top:1px solid var(--rule);padding:18px 0 12px}
+.trait h3{font-family:var(--serif);font-size:17.5px}
+.quote{background:transparent;border-left:2px solid var(--cocoa);border-radius:0;padding:6px 0 6px 22px}
+/* 강의 프로그램: 번호 있는 목록형 */
+.prog{gap:0 40px;counter-reset:pg}
+.prog .pc{background:transparent;border:0;border-top:1px solid var(--cocoa);border-radius:0}
+.prog .pc .bd{padding:20px 0 30px}
+.prog .pc .bd:before{counter-increment:pg;content:counter(pg,decimal-leading-zero);display:block;font-family:var(--serif);font-size:15px;font-weight:700;color:var(--gold);margin-bottom:12px;letter-spacing:.04em}
+.prog .pc h3{font-family:var(--serif);font-size:19px;margin:6px 0 8px}
+.prog .pc .tg{order:2}
+/* 실적 숫자: 선으로만 */
+.stats{gap:0;margin-top:44px;border-top:1px solid var(--cocoa);border-bottom:1px solid var(--rule)}
+.stats div{background:transparent;border:0;border-right:1px solid var(--rule);border-radius:0;padding:24px 12px}
 .stats div:last-child{border-right:0}
-.stats small{color:var(--gold2)}
-.stats b{color:#fff}
-/* 주요 기관: 상자 없이 */
-.key-orgs{background:transparent;border:0;padding:26px 0 6px}
-.key-orgs .chips span{background:#fff;border-color:transparent;box-shadow:0 1px 2px rgba(91,67,53,.08)}
-/* 섭외 절차: 타임라인 */
-.steps{gap:0;margin-top:40px}
-.step{background:transparent;border:0;border-radius:0;padding:0 20px 0 0}
-.step:before{width:44px;height:44px;border-radius:50%;background:var(--cocoa);color:#fff;font-size:16px;display:flex;align-items:center;justify-content:center;position:relative;z-index:1}
-.step:after{content:"";position:absolute;left:52px;right:8px;top:22px;height:1.5px;background:var(--gold2)}
+.stats b{font-size:34px;font-weight:500}
+/* 주요 기관: 테두리 칩 */
+.key-orgs{background:transparent;border:0;border-radius:0;padding:28px 0 4px}
+.key-orgs small{color:var(--sub);font-weight:600;letter-spacing:.06em}
+.key-orgs .chips span{background:transparent;border:1px solid var(--rule);border-radius:4px;color:var(--cocoa)}
+/* 펼치기 */
+.more{background:transparent;border:1px solid var(--rule);border-radius:6px}
+.more[open]{background:rgba(255,255,255,.55)}
+.more summary em{border-radius:4px;border-color:var(--cocoa);background:transparent;color:var(--cocoa)}
+.more summary:hover em{background:var(--cocoa);color:#fff}
+.more .cred .box,.more .orgs-in .box,.more .fee-in .box{background:transparent}
+.more .fee-in .chips span{background:transparent}
+/* 절차: 선으로 이은 단계 */
+.steps{gap:0;margin-top:44px}
+.step{background:transparent;border:0;border-radius:0;padding:0 22px 0 0}
+.step:before{width:40px;height:40px;border-radius:50%;border:1px solid var(--cocoa);background:var(--bg);color:var(--cocoa);font-size:15px;display:flex;align-items:center;justify-content:center;position:relative;z-index:1}
+.step:after{content:"";position:absolute;left:48px;right:8px;top:20px;height:1px;background:var(--rule)}
 .step:last-child:after{display:none}
-.step b{margin-top:14px}
-/* 문의 시점 등: 가벼운 줄 */
-.facts{gap:0;border-top:1px solid var(--sand);border-bottom:1px solid var(--sand);margin-top:32px}
-.facts div{background:transparent;color:var(--sub);border-radius:0;border-right:1px solid var(--sand);padding:16px 18px}
+.step b{margin-top:14px;font-family:var(--serif)}
+section.alt .step:before{background:var(--cream)}
+.facts{gap:0;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);margin-top:36px}
+.facts div{background:transparent;color:var(--sub);border-radius:0;border-right:1px solid var(--rule);padding:16px 18px}
 .facts div:last-child{border-right:0}
 .facts b{color:var(--cocoa)}
-/* 자주 묻는 질문: 아코디언 줄 */
-.faq{margin-top:28px}
-.faq details{background:transparent;border:0;border-bottom:1px solid var(--sand);border-radius:0;padding:16px 4px;margin:0}
-.faq details:first-child{border-top:1px solid var(--sand)}
+/* 자주 묻는 질문 */
+.faq{margin-top:32px}
+.faq details{background:transparent;border:0;border-bottom:1px solid var(--rule);border-radius:0;padding:16px 2px;margin:0}
+.faq details:first-child{border-top:1px solid var(--cocoa)}
 .faq summary{list-style:none;display:flex;justify-content:space-between;gap:12px}
 .faq summary::-webkit-details-marker{display:none}
-.faq summary:after{content:"+";font-weight:400;color:var(--terra);font-size:22px;line-height:1}
+.faq summary:after{content:"+";font-weight:300;color:var(--cocoa);font-size:22px;line-height:1}
 .faq details[open] summary:after{content:"−"}
-/* 지금 하는 일: 세이지 띠 */
-section.band{background:var(--sage-t)}
-.now div{background:rgba(255,255,255,.6);border:0;border-left:3px solid var(--sage);border-radius:0 14px 14px 0}
+/* 후기·블로그 카드: 그림자 없이 차분하게 */
+.col{border-radius:8px;border-color:var(--rule2)}
+/* 지금 하는 일 */
+.now div{background:transparent;border:0;border-left:1px solid var(--rule);border-radius:0;padding:4px 20px}
+.now b{font-family:var(--serif);font-weight:700}
 /* 1:1 상담 */
-.cgrid > .box:nth-child(2){background:var(--sage-t);border-color:transparent}
-.apply{gap:0;margin-top:32px}
-.apply div{background:transparent;border:0;border-radius:0;padding:0 20px 0 0;position:relative}
-.apply div:before{content:counter(a);width:40px;height:40px;border-radius:50%;background:var(--terra);color:#fff;display:flex;align-items:center;justify-content:center;font-size:15px;letter-spacing:0;margin-bottom:12px;position:relative;z-index:1}
-.apply div:after{content:"";position:absolute;left:48px;right:8px;top:20px;height:1.5px;background:rgba(176,101,61,.35)}
+.modes{gap:0;border-top:1px solid var(--cocoa);border-bottom:1px solid var(--rule);margin-bottom:28px}
+.mode{background:transparent;color:var(--ink);border-radius:0;border-right:1px solid var(--rule);padding:22px 24px}
+.mode:last-child{border-right:0}
+.mode b{color:var(--cocoa)}
+.mode span{color:var(--sub)}
+.apply{gap:0;margin-top:36px}
+.apply div{background:transparent;border:0;border-radius:0;padding:0 22px 0 0;position:relative}
+.apply div:before{content:counter(a);width:40px;height:40px;border-radius:50%;border:1px solid var(--cocoa);background:var(--cream);color:var(--cocoa);display:flex;align-items:center;justify-content:center;font-size:15px;letter-spacing:0;margin-bottom:12px;position:relative;z-index:1}
+.apply div:after{content:"";position:absolute;left:48px;right:8px;top:20px;height:1px;background:var(--rule)}
 .apply div:last-child:after{display:none}
-.apply b{color:var(--ink)}
-.crisis{background:var(--rose-t);border:0;border-left:3px solid var(--rose)}
+.apply b{color:var(--ink);font-family:var(--serif)}
+.crisis{background:rgba(255,255,255,.6);border:0;border-left:2px solid var(--cocoa);border-radius:0}
 @media(max-width:960px){
+  .prog{gap:0 24px}
   .stats div:nth-child(2){border-right:0}
-  .stats div:nth-child(-n+2){border-bottom:1px solid rgba(255,255,255,.14)}
+  .stats div:nth-child(-n+2){border-bottom:1px solid var(--rule)}
   .step:after,.apply div:after{display:none}
   .step,.apply div{padding:0 12px 24px 0}
-  .facts div{border-right:0;border-bottom:1px solid var(--sand)}
+  .facts div{border-right:0;border-bottom:1px solid var(--rule)}
   .facts div:last-child{border-bottom:0}
-  .traits{gap:0}
+  .mode{border-right:0;border-bottom:1px solid var(--rule)}
+  .mode:last-child{border-bottom:0}
+  .now div{border-left:0;border-top:1px solid var(--rule);padding:14px 0}
 }
 </style>
 </head>
@@ -526,7 +535,7 @@ section.band{background:var(--sage-t)}
 </section>
 
 <!-- 지금 하는 일 -->
-<section class="band">
+<section class="thin">
   <div class="in">
     <div class="sh"><span class="kick">IN THE FIELD</span><h2>지금 현장에서 하고 있는 일</h2></div>
     <div class="now">
