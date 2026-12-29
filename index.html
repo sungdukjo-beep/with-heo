@@ -188,6 +188,19 @@ section.alt{background:var(--cream)}
 .crisis b{color:var(--cocoa)}
 @media(max-width:960px){.stats{grid-template-columns:1fr 1fr}.orgs{grid-template-columns:1fr}.facts{grid-template-columns:1fr}}
 
+.more{margin-top:40px;background:#fff;border:1px solid var(--line);border-radius:18px}
+.more summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:20px 24px}
+.more summary::-webkit-details-marker{display:none}
+.more summary b{display:block;font-family:var(--serif);font-size:18px;color:var(--cocoa)}
+.more summary small{font-size:13.5px;color:var(--sub)}
+.more summary em{font-style:normal;flex:none;font-size:14px;font-weight:700;color:var(--cocoa);border:1px solid var(--cocoa);border-radius:999px;padding:6px 14px}
+.more summary em:before{content:"펼치기 +"}
+.more[open] summary em:before{content:"접기 −"}
+.more summary:hover em{background:var(--cocoa);color:#fff}
+.more[open] summary{border-bottom:1px solid var(--line)}
+.more .cred{padding:22px 24px 24px}
+.more .cred .box{background:var(--bg)}
+
 footer{padding:40px 0 56px;color:var(--sub);font-size:14px}
 footer .in{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between;align-items:center}
 footer .links a{margin-left:16px;text-decoration:none;font-weight:600;color:var(--brown)}
@@ -233,10 +246,10 @@ footer .links a:first-child{margin-left:0}
     <button class="menu-t" onclick="document.querySelector('nav').classList.toggle('open')">메뉴</button>
     <nav>
       <a href="#about">소개</a>
+      <a href="#career">이력</a>
       <a href="#lecture">강의 프로그램</a>
       <a href="#reviews">강의 후기</a>
       <a href="#counsel">1:1 상담</a>
-      <a href="#career">이력</a>
       <a href="#column">마음 칼럼</a>
       <a href="#contact">문의</a>
     </nav>
@@ -298,6 +311,33 @@ footer .links a:first-child{margin-left:0}
         <blockquote class="quote">다른 사람을 참으로 이해한다는 것은 그 사람을 위해 나 자신 안에 공간을 만들지 않고는 불가능하다.<cite>스캇 펙, 『아직도 가야 할 길』</cite></blockquote>
       </div>
     </div>
+    <details class="more" id="career">
+      <summary><span><b>자세한 이력 보기</b><small>자격 · 학력 · 현재 활동 · 이전 경력</small></span><em></em></summary>
+      <div class="cred">
+      <div class="box"><h3>자격</h3><ul>
+        <li>상담심리사 1급 (제1666호)<small>한국상담심리학회</small></li>
+        <li>임상심리사 2급<small>한국산업인력공단</small></li>
+        <li>MBTI 일반강사<small>한국MBTI연구소</small></li>
+      </ul></div>
+      <div class="box"><h3>학력 · 현재</h3><ul>
+        <li>숙명여자대학교 일반대학원 교육학과 석사<small>상담 및 생활지도 전공 (2011.2)</small></li>
+        <li><span class="now-tag">현</span>한국EAP협회 협약상담사</li>
+        <li><span class="now-tag">현</span>이지앤웰니스 협약상담사</li>
+        <li><span class="now-tag">현</span>공무원연금공단 '다슬' 전문상담사 (온라인 상담)</li>
+        <li><span class="now-tag">현</span>마인드스테이 심리상담센터 객원상담사</li>
+      </ul></div>
+      <div class="box"><h3>이전 경력</h3><ul>
+        <li><span class="was-tag">전</span>kt해아림 심리상담센터 상담원</li>
+        <li><span class="was-tag">전</span>한남대학교 학생상담센터 시간제 상담원</li>
+        <li><span class="was-tag">전</span>국민은행 콜센터 상주상담사</li>
+        <li><span class="was-tag">전</span>카이스트 상담센터 객원 상담원</li>
+        <li><span class="was-tag">전</span>마이스토리 심리상담센터 상담사</li>
+        <li><span class="was-tag">전</span>서울특별시청소년상담복지센터 상담원</li>
+        <li><span class="was-tag">전</span>숙명여자대학교 학생생활상담소 상담조교</li>
+        <li><span class="was-tag">전</span>전라북도청소년상담지원센터 상담원</li>
+      </ul></div>
+      </div>
+    </details>
   </div>
 </section>
 
@@ -462,37 +502,6 @@ footer .links a:first-child{margin-left:0}
   </div>
 </section>
 
-<!-- 이력 -->
-<section id="career">
-  <div class="in">
-    <div class="sh"><span class="kick">CREDENTIALS</span><h2>자격과 경력</h2></div>
-    <div class="cred">
-      <div class="box"><h3>자격</h3><ul>
-        <li>상담심리사 1급 (제1666호)<small>한국상담심리학회</small></li>
-        <li>임상심리사 2급<small>한국산업인력공단</small></li>
-        <li>MBTI 일반강사<small>한국MBTI연구소</small></li>
-      </ul></div>
-      <div class="box"><h3>학력 · 현재</h3><ul>
-        <li>숙명여자대학교 일반대학원 교육학과 석사<small>상담 및 생활지도 전공 (2011.2)</small></li>
-        <li><span class="now-tag">현</span>한국EAP협회 협약상담사</li>
-        <li><span class="now-tag">현</span>이지앤웰니스 협약상담사</li>
-        <li><span class="now-tag">현</span>공무원연금공단 '다슬' 전문상담사 (온라인 상담)</li>
-        <li><span class="now-tag">현</span>마인드스테이 심리상담센터 객원상담사</li>
-      </ul></div>
-      <div class="box"><h3>이전 경력</h3><ul>
-        <li><span class="was-tag">전</span>kt해아림 심리상담센터 상담원</li>
-        <li><span class="was-tag">전</span>한남대학교 학생상담센터 시간제 상담원</li>
-        <li><span class="was-tag">전</span>국민은행 콜센터 상주상담사</li>
-        <li><span class="was-tag">전</span>카이스트 상담센터 객원 상담원</li>
-        <li><span class="was-tag">전</span>마이스토리 심리상담센터 상담사</li>
-        <li><span class="was-tag">전</span>서울특별시청소년상담복지센터 상담원</li>
-        <li><span class="was-tag">전</span>숙명여자대학교 학생생활상담소 상담조교</li>
-        <li><span class="was-tag">전</span>전라북도청소년상담지원센터 상담원</li>
-      </ul></div>
-    </div>
-  </div>
-</section>
-
 <!-- 칼럼 -->
 <section id="column" class="alt">
   <div class="in">
@@ -548,6 +557,11 @@ footer .links a:first-child{margin-left:0}
 
 <script>
 document.querySelectorAll('nav a').forEach(a=>a.addEventListener('click',()=>document.querySelector('nav').classList.remove('open')));
+</script>
+<script>
+(function(){function o(){if(location.hash==='#career'){var d=document.getElementById('career');if(d){d.open=true;d.scrollIntoView();}}}
+document.querySelectorAll('a[href="#career"]').forEach(function(a){a.addEventListener('click',function(){var d=document.getElementById('career');if(d)d.open=true;});});
+window.addEventListener('hashchange',o);o();})();
 </script>
 </body>
 </html>
